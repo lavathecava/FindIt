@@ -563,6 +563,21 @@ body{background-color:#f3f5f8;background-image:radial-gradient(ellipse at 8% 5%,
 .checklist-pick-icon{width:29px;height:29px;font-size:15px}
 @media(max-width:760px){.checklist-grid{grid-template-columns:1fr}}
 
+.activity-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:16px}
+.activity-card{--activity-accent:#7189d8;background:var(--panel,#fff);border:1px solid var(--line,#e7ebf0);border-radius:14px;padding:18px;box-shadow:0 5px 20px rgba(35,51,75,.035);min-width:0;position:relative;overflow:hidden}
+.activity-card:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--activity-accent)}
+.activity-top{display:flex;align-items:flex-start;gap:12px}.activity-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;background:color-mix(in srgb,var(--activity-accent) 13%,transparent);font-size:23px;flex:0 0 auto}
+.activity-copy{min-width:0;flex:1}.activity-copy h2{font-size:16px;margin:1px 0 5px;color:var(--text,#344054);overflow-wrap:anywhere}.activity-copy p{font-size:12px;color:var(--muted,#8491a3);margin:0;line-height:1.5;overflow-wrap:anywhere}
+.activity-meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 10px}.activity-pill{font-size:10px;padding:5px 8px;border-radius:99px;background:var(--soft,#f2f5fa);color:var(--muted,#738096)}
+.activity-progress{height:6px;background:var(--soft,#edf0f4);border-radius:99px;overflow:hidden;margin:9px 0 7px}.activity-progress span{height:100%;display:block;border-radius:99px;background:var(--activity-accent);transition:width .2s}.activity-progress-label{font-size:10px;color:var(--muted,#8491a3);display:flex;justify-content:space-between}
+.activity-actions{display:flex;gap:7px;margin-top:15px;flex-wrap:wrap}.activity-actions button{font-size:11px}
+.activity-item-list{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.activity-item-chip{font-size:10px;padding:5px 8px;border:1px solid var(--line,#e7ebf0);border-radius:7px;color:var(--muted,#738096)}
+.activity-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.activity-form-grid .form-field:first-child,.activity-form-grid .form-field.full{grid-column:1/-1}
+.activity-color-row{display:flex;gap:9px;flex-wrap:wrap}.activity-color{width:27px;height:27px;border-radius:50%;border:3px solid var(--panel,#fff);outline:1px solid var(--line,#d8dee8);cursor:pointer}.activity-color.selected{outline:2px solid var(--text,#344054)}
+.activity-emoji-row{display:flex;gap:7px;flex-wrap:wrap}.activity-emoji{border:1px solid var(--line,#e7ebf0);background:var(--panel,#fff);border-radius:8px;width:36px;height:36px;font-size:19px;cursor:pointer}.activity-emoji.selected{border-color:var(--blue,#7189d8);background:var(--blue-light,#eef2ff)}
+@media(max-width:760px){.activity-form-grid{grid-template-columns:1fr}.activity-form-grid .form-field:first-child,.activity-form-grid .form-field.full{grid-column:auto}}
+
+
 @media(max-width:1000px){
   .item-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -932,6 +947,12 @@ body[data-app-theme="forest"] .tag{background:#345342;color:#e0f3e6}
 .logo-name{background:linear-gradient(100deg,#344fc2 0%,#617be9 52%,#36a9a0 100%);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.9px}
 .profile-brand .logo-mark{width:48px;height:48px;flex-basis:48px;border-radius:15px}
 .profile-brand .logo-mark .findit-symbol{width:38px;height:38px}
+
+/* Global search and command center */
+.global-search{width:min(310px,28vw);height:39px;border:1px solid var(--line,#e7ebf0);background:var(--panel,#fff);border-radius:10px;padding:0 13px;color:var(--text,#344054);font:inherit;font-size:12px;outline:none}.global-search:focus{border-color:#91a4d8;box-shadow:0 0 0 3px rgba(113,137,216,.12)}
+.command-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.command-card{background:var(--panel,#fff);border:1px solid var(--line,#e7ebf0);border-radius:14px;padding:18px;min-width:0}.command-card h2{font-size:14px;margin:0 0 6px}.command-card p{font-size:11px;color:var(--muted,#8491a3);margin:0 0 13px;line-height:1.55}.command-actions{display:flex;flex-wrap:wrap;gap:8px}.command-stat{font-size:25px;font-weight:750;letter-spacing:-1px;color:var(--text,#344054)}
+.global-results{display:grid;gap:7px;margin-top:15px}.global-result{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border:1px solid var(--line,#e7ebf0);border-radius:10px;background:var(--panel,#fff);cursor:pointer;color:var(--text,#344054)}.global-result:hover{border-color:#aebce0;background:var(--soft,#f7f8fb)}.global-result-name{font-size:12px;font-weight:650;flex:1;min-width:0;overflow-wrap:anywhere}.global-result-detail{font-size:10px;color:var(--muted,#8491a3)}.type-label{font-size:9px;letter-spacing:.8px;font-weight:800;padding:5px 8px;border-radius:6px;background:var(--soft,#f0f3f7);color:var(--muted,#748198);white-space:nowrap}
+@media(max-width:760px){.global-search{width:100%;max-width:none}.topbar-right{gap:7px;flex-wrap:wrap}.command-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -947,10 +968,12 @@ body[data-app-theme="forest"] .tag{background:#345342;color:#e0f3e6}
   <div class="nav-label">WORKSPACE</div>
   <nav class="nav">
     <button class="active" data-page="dashboard"><span class="nav-icon">▦</span>Dashboard</button>
+    <button data-page="command"><span class="nav-icon">⌘</span>Command Center</button>
     <button data-page="items"><span class="nav-icon">▤</span>All Items</button>
     <button data-page="locations"><span class="nav-icon">⌖</span>Locations</button>
     <button data-page="categories"><span class="nav-icon">▧</span>Categories</button>
     <button data-page="checklists"><span class="nav-icon">☑</span>Checklists</button>
+    <button data-page="activities"><span class="nav-icon">✦</span>Activities</button>
   </nav>
 
   <div class="nav-label">PREFERENCES</div>
@@ -975,6 +998,7 @@ body[data-app-theme="forest"] .tag{background:#345342;color:#e0f3e6}
     </div>
   </div>
   <div class="topbar-right">
+    <input class="global-search" id="globalSearch" type="search" placeholder="⌕  Search everything..." aria-label="Search everything">
     <button class="btn btn-primary" id="addTop">＋ Add Item</button>
     <button class="profile-switch" id="profileSwitch" type="button" title="Switch profile">
        <span class="profile-dot" id="profileInitial">?</span>
@@ -985,6 +1009,17 @@ body[data-app-theme="forest"] .tag{background:#345342;color:#e0f3e6}
 </header>
 
 <div class="content">
+
+<!-- COMMAND CENTER -->
+<section class="page" id="page-command">
+  <div class="heading"><div><h1>Command Center</h1><div class="subheading">Your whole FindIt workspace, at a glance.</div></div><button class="btn btn-primary" data-add>＋ Add Item</button></div>
+  <div class="command-grid">
+    <article class="command-card"><h2>Workspace overview</h2><p>A quick snapshot of everything in this profile.</p><div class="stats"><div><div class="command-stat" id="commandItems">0</div><div class="stat-label">ITEMS</div></div><div><div class="command-stat" id="commandActivities">0</div><div class="stat-label">ACTIVITIES</div></div><div><div class="command-stat" id="commandLists">0</div><div class="stat-label">CHECKLISTS</div></div></div></article>
+    <article class="command-card"><h2>Quick actions</h2><p>Jump straight into the things you do most.</p><div class="command-actions"><button class="btn btn-primary" data-add>＋ Add item</button><button class="btn" id="commandAddActivity">＋ Activity</button><button class="btn" id="commandAddChecklist">＋ Checklist</button></div></article>
+    <article class="command-card"><h2>Find something</h2><p>Search across items, activities, checklists, locations, and categories.</p><input id="commandSearch" class="global-search" style="width:100%;max-width:none" placeholder="Try ‘backpack’ or ‘basketball’"><div class="global-results" id="commandResults"></div></article>
+    <article class="command-card"><h2>Recently added</h2><p>Your latest inventory additions.</p><div id="commandRecent" class="global-results"></div></article>
+  </div>
+</section>
 
 <!-- DASHBOARD -->
 <section class="page active" id="page-dashboard">
@@ -1055,6 +1090,15 @@ body[data-app-theme="forest"] .tag{background:#345342;color:#e0f3e6}
     <button class="btn btn-primary" id="addChecklist">＋ Create Checklist</button>
   </div>
   <div class="checklist-grid" id="checklistList"></div>
+</section>
+
+<!-- ACTIVITIES -->
+<section class="page" id="page-activities">
+  <div class="heading">
+    <div><h1>Activities</h1><div class="subheading">Plan the things you do, track progress, and keep everything you need together.</div></div>
+    <button class="btn btn-primary" id="addActivity">＋ Create Activity</button>
+  </div>
+  <div class="activity-grid" id="activityList"></div>
 </section>
 
 <!-- SETTINGS -->
@@ -1178,6 +1222,23 @@ body[data-app-theme="forest"] .tag{background:#345342;color:#e0f3e6}
   </form>
 </dialog>
 
+<dialog id="activityModal">
+  <div class="modal-header"><h2 id="activityModalTitle">Create Activity</h2><button class="close" id="closeActivity">✕</button></div>
+  <form id="activityForm">
+    <div class="activity-form-grid">
+      <div class="form-field"><label for="activityName">ACTIVITY NAME *</label><input id="activityName" maxlength="80" required placeholder="e.g. Basketball practice"></div>
+      <div class="form-field"><label for="activityDate">DATE (OPTIONAL)</label><input id="activityDate" type="date"></div>
+      <div class="form-field full"><label for="activityDescription">DESCRIPTION</label><textarea id="activityDescription" rows="2" maxlength="280" placeholder="What is this activity about?"></textarea></div>
+      <div class="form-field"><label for="activityStatus">STATUS</label><select id="activityStatus"><option>Planned</option><option>In progress</option><option>Completed</option></select></div>
+      <div class="form-field"><label for="activityProgress">PROGRESS <span id="activityProgressValue">0%</span></label><input id="activityProgress" type="range" min="0" max="100" value="0"></div>
+      <div class="form-field full"><label>ICON</label><div class="activity-emoji-row" id="activityEmojiPicker"></div></div>
+      <div class="form-field full"><label>ACCENT COLOR</label><div class="activity-color-row" id="activityColorPicker"></div></div>
+      <div class="form-field full"><label>LINK INVENTORY ITEMS</label><div class="checklist-picker-tools"><input id="activityItemSearch" placeholder="Search your items..."><span id="activitySelectionCount">0 selected</span></div><div class="checklist-picker" id="activityItemPicker"></div></div>
+    </div>
+    <div class="modal-actions"><button type="button" class="btn" id="cancelActivity">Cancel</button><button type="submit" class="btn btn-primary" id="saveActivityButton">Create Activity</button></div>
+  </form>
+</dialog>
+
 <dialog id="locationModal">
   <div class="modal-header">
     <h2>Add Location</h2>
@@ -1268,6 +1329,10 @@ const $=id=>document.getElementById(id);
 let items=[];
 let locations=[];
 let checklists=[];
+let activities=[];
+let editingActivityId=null;
+let selectedActivityEmoji="🎯";
+let selectedActivityColor="#7189d8";
 let profiles=[];
 let activeProfileId=null;
 let selectedProfileAvatar="";
@@ -1318,14 +1383,14 @@ function load(){
     activeProfileId=localStorage.getItem(ACTIVE_PROFILE_KEY);
   }catch(e){profiles=[];activeProfileId=null;legacyItems=[];legacyLocations=[]}
   const active=profiles.find(p=>p.id===activeProfileId);
-  if(active){items=Array.isArray(active.items)?active.items:[];locations=Array.isArray(active.locations)?active.locations:[];checklists=Array.isArray(active.checklists)?active.checklists:[]}
-  else{items=[];locations=[];checklists=[];activeProfileId=null}
+  if(active){items=Array.isArray(active.items)?active.items:[];locations=Array.isArray(active.locations)?active.locations:[];checklists=Array.isArray(active.checklists)?active.checklists:[];activities=Array.isArray(active.activities)?active.activities:[]}
+  else{items=[];locations=[];checklists=[];activities=[];activeProfileId=null}
 }
 function save(){
   try{
     const profile=profiles.find(p=>p.id===activeProfileId);
     if(!profile)return false;
-    profile.items=items;profile.locations=locations;profile.checklists=checklists;
+    profile.items=items;profile.locations=locations;profile.checklists=checklists;profile.activities=activities;
     localStorage.setItem(PROFILES_KEY,JSON.stringify(profiles));
     localStorage.setItem(ACTIVE_PROFILE_KEY,activeProfileId);
     return true;
@@ -1370,7 +1435,7 @@ function showProfileGate(){
 }
 function chooseProfile(id){
   const profile=profiles.find(p=>p.id===id);if(!profile)return;
-  activeProfileId=id;items=Array.isArray(profile.items)?profile.items:[];locations=Array.isArray(profile.locations)?profile.locations:[];checklists=Array.isArray(profile.checklists)?profile.checklists:[];
+  activeProfileId=id;items=Array.isArray(profile.items)?profile.items:[];locations=Array.isArray(profile.locations)?profile.locations:[];checklists=Array.isArray(profile.checklists)?profile.checklists:[];activities=Array.isArray(profile.activities)?profile.activities:[];
   localStorage.setItem(ACTIVE_PROFILE_KEY,id);$("profileGate").hidden=true;
   $("profileName").textContent=profile.name;
   $("profileInitial").outerHTML=profileEmblemMarkup(profile,profile.name.trim().charAt(0).toUpperCase()).replace("profile-dot profile-emblem", "profile-dot profile-emblem") .replace("<span class=", "<span id=\"profileInitial\" class=");
@@ -1438,7 +1503,7 @@ async function createProfile(){
     return;
   }
   const firstProfile=profiles.length===0;
-  const profile={id:makeId(),name,avatar:selectedProfileAvatar,theme:selectedProfileTheme,effect:selectedProfileEffect,items:firstProfile?legacyItems:[],locations:firstProfile?legacyLocations:[],checklists:[]};
+  const profile={id:makeId(),name,avatar:selectedProfileAvatar,theme:selectedProfileTheme,effect:selectedProfileEffect,items:firstProfile?legacyItems:[],locations:firstProfile?legacyLocations:[],checklists:[],activities:[]};
   profiles.push(profile);
   try{
     localStorage.setItem(PROFILES_KEY,JSON.stringify(profiles));
@@ -1473,8 +1538,8 @@ function navigate(page){
     b.classList.toggle("active",b.dataset.page===page);
   });
   const title={
-    dashboard:"Dashboard",items:"All Items",
-    locations:"Locations",categories:"Categories",checklists:"Checklists",settings:"Settings"
+    dashboard:"Dashboard",command:"Command Center",items:"All Items",
+    locations:"Locations",categories:"Categories",checklists:"Checklists",activities:"Activities",settings:"Settings"
   }[page];
   $("headerTitle").textContent=title;
   $("breadcrumb").textContent=title;
@@ -1514,6 +1579,7 @@ function renderDashboard(){
   $("recentItems").innerHTML=recent.length
     ?recent.map(card).join("")
     :empty("No items yet","Start organizing by adding your first item.");
+  renderCommandCenter();
 }
 function renderItems(){
   const q=$("search").value.toLowerCase().trim();
@@ -1599,6 +1665,59 @@ function updateChecklistItem(listId,itemId,checked){
   list.checkedIds=[...set];
   save();renderChecklists();
 }
+const activityEmojis=["🎯","🎮","⚽","🏀","🎨","📚","✈️","🎬","🏃","🎉","🎵","🧩","🚲","🏕️","💻","🌱"];
+const activityColors=["#7189d8","#43a58f","#d18a55","#a17acb","#d36f89","#5d9fbd","#8996a8"];
+function renderActivities(){
+  const host=$("activityList");
+  if(!activities.length){host.innerHTML=`<div class="empty"><div class="empty-icon">✦</div><h3>No activities yet</h3><p>Create an activity to organize hobbies, sports, trips, projects, and more.</p><button class="btn btn-primary" id="emptyAddActivity">＋ Create Activity</button></div>`;return}
+  host.innerHTML=activities.slice().sort((a,b)=>(a.date||"9999").localeCompare(b.date||"9999")).map(a=>{
+    const linked=(a.itemIds||[]).map(id=>items.find(i=>i.id===id)).filter(Boolean);
+    const progress=Math.max(0,Math.min(100,Number(a.progress)||0));
+    return `<article class="activity-card" style="--activity-accent:${esc(a.color||"#7189d8")}"><div class="activity-top"><div class="activity-icon">${esc(a.emoji||"🎯")}</div><div class="activity-copy"><h2>${esc(a.name)}</h2><p>${esc(a.description||"No description added yet.")}</p></div></div><div class="activity-meta"><span class="activity-pill">${esc(a.status||"Planned")}</span>${a.date?`<span class="activity-pill">📅 ${esc(a.date)}</span>`:""}<span class="activity-pill">${linked.length} linked item${linked.length===1?"":"s"}</span></div><div class="activity-progress-label"><span>Progress</span><strong>${progress}%</strong></div><div class="activity-progress"><span style="width:${progress}%"></span></div>${linked.length?`<div class="activity-item-list">${linked.slice(0,4).map(i=>`<span class="activity-item-chip">${esc(i.name)}</span>`).join("")}${linked.length>4?`<span class="activity-item-chip">+${linked.length-4} more</span>`:""}</div>`:""}<div class="activity-actions"><button class="small-btn" data-edit-activity="${esc(a.id)}">Edit activity</button><button class="small-btn danger" data-delete-activity="${esc(a.id)}">Delete</button></div></article>`;
+  }).join("");
+}
+function openActivityModal(activity=null){
+  editingActivityId=activity?.id||null;selectedActivityEmoji=activity?.emoji||"🎯";selectedActivityColor=activity?.color||"#7189d8";
+  $("activityForm").reset();$("activityModalTitle").textContent=activity?"Edit Activity":"Create Activity";$("saveActivityButton").textContent=activity?"Save Changes":"Create Activity";
+  $("activityName").value=activity?.name||"";$("activityDescription").value=activity?.description||"";$("activityDate").value=activity?.date||"";$("activityStatus").value=activity?.status||"Planned";$("activityProgress").value=activity?.progress??0;$("activityProgressValue").textContent=`${$("activityProgress").value}%`;
+  $("activityEmojiPicker").innerHTML=activityEmojis.map(e=>`<button type="button" class="activity-emoji ${e===selectedActivityEmoji?"selected":""}" data-activity-emoji="${e}">${e}</button>`).join("");
+  $("activityColorPicker").innerHTML=activityColors.map(c=>`<button type="button" class="activity-color ${c===selectedActivityColor?"selected":""}" style="background:${c}" data-activity-color="${c}" aria-label="Choose ${c}"></button>`).join("");
+  $("activityItemPicker").innerHTML=items.length?items.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(i=>`<label class="checklist-pick-row"><input type="checkbox" value="${esc(i.id)}" ${(activity?.itemIds||[]).includes(i.id)?"checked":""}><span class="checklist-pick-icon">${i.photo?`<img src="${i.photo}" alt="">`:esc(icons[i.category]||"📦")}</span><span><strong>${esc(i.name)}</strong><small>${esc(i.location||i.category||"")}</small></span></label>`).join(""):'<div class="checklist-no-items">Add inventory items to link them to activities.</div>';
+  $("activityItemSearch").value="";updateActivitySelection();$("activityModal").showModal();$("activityName").focus();
+}
+function updateActivitySelection(){const rows=[...$("activityItemPicker").querySelectorAll(".checklist-pick-row")];$("activitySelectionCount").textContent=`${rows.filter(r=>r.querySelector("input").checked).length} selected`;}
+
+function globalSearchResults(query){
+  const q=String(query||"").trim().toLowerCase();if(!q)return [];
+  const out=[];const add=(name,type,detail,page,id)=>{out.push({name,type,detail,page,id})};
+  items.forEach(i=>{if([i.name,i.location,i.category,i.notes].join(" ").toLowerCase().includes(q))add(i.name,"ITEM",[i.category,i.location].filter(Boolean).join(" · "),"items",i.id)});
+  activities.forEach(a=>{if([a.name,a.description,a.status,a.date].join(" ").toLowerCase().includes(q))add(a.name,"ACTIVITY",[a.status,a.date].filter(Boolean).join(" · "),"activities",a.id)});
+  checklists.forEach(c=>{if([c.name,...(c.itemIds||[]).map(id=>items.find(i=>i.id===id)?.name||"")].join(" ").toLowerCase().includes(q))add(c.name,"CHECKLIST",`${(c.itemIds||[]).length} items`,"checklists",c.id)});
+  allLocations().forEach(l=>{if(l.toLowerCase().includes(q))add(l,"LOCATION","Storage location","locations",l)});
+  unique("category").forEach(c=>{if(c.toLowerCase().includes(q))add(c,"CATEGORY","Inventory category","categories",c)});
+  return out.slice(0,30);
+}
+function paintGlobalResults(host,query){
+  if(!host)return;const results=globalSearchResults(query);
+  host.innerHTML=!query.trim()?"":results.length?results.map((r,n)=>`<button class="global-result" data-global-result="${n}" data-global-page="${r.page}" data-global-id="${esc(r.id)}"><span class="global-result-name">${esc(r.name)}</span><span class="global-result-detail">${esc(r.detail||"")}</span><span class="type-label">${r.type}</span></button>`).join(""):'<div class="muted" style="padding:12px;font-size:12px">No matching results. Try another search.</div>';
+  host._results=results;
+}
+function openGlobalResult(button){
+  const host=button.parentElement;const result=host?._results?.[Number(button.dataset.globalResult)];if(!result)return;
+  navigate(result.page);
+  if(result.page==="items"){const item=items.find(i=>i.id===result.id);if(item)openItem(item)}
+  if(result.page==="activities"){const a=activities.find(x=>x.id===result.id);if(a)openActivityModal(a)}
+  if(result.page==="checklists"){const list=checklists.find(x=>x.id===result.id);if(list){const card=[...$("checklistList").children].find(el=>el.textContent.includes(list.name));card?.scrollIntoView({behavior:"smooth",block:"center"})}}
+  if(result.page==="locations"){$("search").value=result.id;renderItems()}
+  if(result.page==="categories"){$("filter").value=result.id;renderItems()}
+}
+function renderCommandCenter(){
+  if(!$("commandItems"))return;
+  $("commandItems").textContent=items.length;$("commandActivities").textContent=activities.length;$("commandLists").textContent=checklists.length;
+  const recent=[...items].sort((a,b)=>(b.created||0)-(a.created||0)).slice(0,4);
+  $("commandRecent").innerHTML=recent.length?recent.map(i=>`<button class="global-result" data-command-item="${esc(i.id)}"><span class="global-result-name">${esc(i.name)}</span><span class="type-label">ITEM</span></button>`).join(""):'<div class="muted" style="font-size:11px">New items will show up here.</div>';
+}
+
 function updateFilter(){
   const old=$("filter").value;
   $("filter").innerHTML='<option value="">All categories</option>'+
@@ -1612,6 +1731,8 @@ function render(){
   renderLocations();
   renderCategories();
   renderChecklists();
+  renderActivities();
+  renderCommandCenter();
 }
 function refreshItemLocationChoices(){
   const list=allLocations().sort((a,b)=>locationDepth(a)-locationDepth(b)||a.localeCompare(b));
@@ -1738,6 +1859,8 @@ document.addEventListener("click",e=>{
   const removeLoc=e.target.closest("[data-remove-location]");
   const addSub=e.target.closest("[data-add-sublocation]");
   const cat=e.target.closest("[data-category]");
+  const globalResult=e.target.closest("[data-global-result]");
+  if(globalResult){openGlobalResult(globalResult);return;}
   if(edit){
     const item=items.find(i=>i.id===edit.dataset.edit);
     if(item)openItem(item);
@@ -1821,8 +1944,28 @@ $("checklistList").addEventListener("click",e=>{
   if(save()){renderChecklists();notify("Checklist deleted.")}else checklists=previous;
 });
 
+$("addActivity").addEventListener("click",()=>openActivityModal());
+$("closeActivity").addEventListener("click",()=>$("activityModal").close());
+$("cancelActivity").addEventListener("click",()=>$("activityModal").close());
+$("activityProgress").addEventListener("input",()=>$("activityProgressValue").textContent=`${$("activityProgress").value}%`);
+$("activityItemSearch").addEventListener("input",()=>{const q=$("activityItemSearch").value.toLowerCase().trim();$("activityItemPicker").querySelectorAll(".checklist-pick-row").forEach(row=>row.hidden=!row.textContent.toLowerCase().includes(q));});
+$("activityItemPicker").addEventListener("change",updateActivitySelection);
+$("activityEmojiPicker").addEventListener("click",e=>{const b=e.target.closest("[data-activity-emoji]");if(!b)return;selectedActivityEmoji=b.dataset.activityEmoji;$("activityEmojiPicker").querySelectorAll("button").forEach(x=>x.classList.toggle("selected",x===b));});
+$("activityColorPicker").addEventListener("click",e=>{const b=e.target.closest("[data-activity-color]");if(!b)return;selectedActivityColor=b.dataset.activityColor;$("activityColorPicker").querySelectorAll("button").forEach(x=>x.classList.toggle("selected",x===b));});
+$("activityForm").addEventListener("submit",e=>{e.preventDefault();const name=$("activityName").value.trim();if(!name)return;const prior=activities.find(a=>a.id===editingActivityId);const activity={id:editingActivityId||makeId(),name,description:$("activityDescription").value.trim(),date:$("activityDate").value,status:$("activityStatus").value,progress:Number($("activityProgress").value),emoji:selectedActivityEmoji,color:selectedActivityColor,itemIds:[...$("activityItemPicker").querySelectorAll('input[type="checkbox"]:checked')].map(x=>x.value),created:prior?.created||Date.now()};const previous=activities;activities=editingActivityId?activities.map(a=>a.id===editingActivityId?activity:a):[...activities,activity];if(!save()){activities=previous;return;}$("activityModal").close();renderActivities();notify(editingActivityId?"Activity updated.":"Activity created.");});
+$("activityList").addEventListener("click",e=>{if(e.target.closest("#emptyAddActivity")){openActivityModal();return;}const edit=e.target.closest("[data-edit-activity]");if(edit){openActivityModal(activities.find(a=>a.id===edit.dataset.editActivity));return;}const del=e.target.closest("[data-delete-activity]");if(del){const activity=activities.find(a=>a.id===del.dataset.deleteActivity);if(!activity||!confirm(`Delete the activity "${activity.name}"?`))return;const old=activities;activities=activities.filter(a=>a.id!==activity.id);if(save()){renderActivities();notify("Activity deleted.");}else activities=old;}});
+
+$("globalSearch").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();navigate("command");$("commandSearch").value=e.target.value;paintGlobalResults($("commandResults"),e.target.value);$("commandSearch").focus();}});
+$("commandSearch").addEventListener("input",e=>paintGlobalResults($("commandResults"),e.target.value));
+$("commandResults").addEventListener("click",e=>{const b=e.target.closest("[data-global-result]");if(b)openGlobalResult(b)});
+$("commandRecent").addEventListener("click",e=>{const b=e.target.closest("[data-command-item]");if(b){const item=items.find(i=>i.id===b.dataset.commandItem);if(item)openItem(item)}});
+$("commandAddActivity").addEventListener("click",()=>openActivityModal());
+$("commandAddChecklist").addEventListener("click",()=>openChecklistModal());
+$("globalSearch").addEventListener("input",e=>{if(!e.target.value.trim())return;});
+document.addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();$("globalSearch").focus();$("globalSearch").select();}if(e.key==="Escape"&&document.activeElement===$("globalSearch"))$("globalSearch").blur();});
+
 $("export").addEventListener("click",()=>{
-  const blob=new Blob([JSON.stringify({items,locations,checklists},null,2)],{type:"application/json"});
+  const blob=new Blob([JSON.stringify({items,locations,checklists,activities},null,2)],{type:"application/json"});
   const url=URL.createObjectURL(blob);
   const a=document.createElement("a");
   a.href=url;a.download="findit-backup.json";a.click();
@@ -1839,18 +1982,19 @@ $("importFile").addEventListener("change",async e=>{
       i&&typeof i.name==="string"&&typeof i.location==="string"
     ))throw new Error("Invalid backup file.");
     if(!confirm("Replace your current inventory with this backup?"))return;
-    const oldItems=items,oldLocations=locations,oldChecklists=checklists;
+    const oldItems=items,oldLocations=locations,oldChecklists=checklists,oldActivities=activities;
     items=incoming;
     locations=Array.isArray(data.locations)?data.locations:[];
     checklists=Array.isArray(data.checklists)?data.checklists:[];
-    if(!save()){items=oldItems;locations=oldLocations;checklists=oldChecklists;return}
+    activities=Array.isArray(data.activities)?data.activities:[];
+    if(!save()){items=oldItems;locations=oldLocations;checklists=oldChecklists;activities=oldActivities;return}
     render();notify("Backup imported.");
   }catch(err){notify(err.message||"Could not import file.")}
   e.target.value="";
 });
 $("clear").addEventListener("click",()=>{
   if(!confirm("Permanently delete all inventory data?"))return;
-  items=[];locations=[];checklists=[];save();render();notify("Inventory cleared.");
+  items=[];locations=[];checklists=[];activities=[];save();render();notify("Inventory and activities cleared.");
 });
 $("profileSwitch").addEventListener("click",showProfileGate);
 $("createProfile").addEventListener("click",createProfile);
