@@ -126,43 +126,32 @@ button:focus-visible,input:focus-visible,select:focus-visible{
 .crumb{font-size:12px;color:var(--muted)}
 .page-title{font-size:18px;font-weight:750}
 .topbar-right{display:flex;align-items:center;gap:10px}
-.profile-switch{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 10px;color:var(--text);font-size:12px;font-weight:650;max-width:190px}
-.profile-dot{width:25px;height:25px;border-radius:8px;background:var(--blue-light);color:var(--blue);display:grid;place-items:center;font-size:11px;font-weight:800;flex:0 0 25px}
+ .profile-switch{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 11px;color:var(--text);font-size:12px;font-weight:650;max-width:190px}
 .profile-switch-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.profile-gate{position:fixed;inset:0;background:radial-gradient(ellipse at 15% 18%,#dce7ff 0,transparent 34%),radial-gradient(ellipse at 88% 82%,#d9f0e9 0,transparent 32%),linear-gradient(135deg,#f7f8fc,#f1f4fb);z-index:100;display:grid;place-items:center;padding:22px;overflow:auto}
-.profile-gate:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(circle at 12% 20%,#fff 0 2px,transparent 3px),radial-gradient(circle at 83% 24%,#9eb4f4 0 2px,transparent 3px),radial-gradient(circle at 72% 78%,#a9dacf 0 2px,transparent 3px),radial-gradient(circle at 24% 86%,#d8c8ff 0 2px,transparent 3px);background-size:190px 170px,230px 210px,260px 240px,210px 190px;animation:gateFloat 28s linear infinite}
-@keyframes gateFloat{to{background-position:70px -50px,-55px 65px,45px -60px,-65px 45px}}
-@media(prefers-reduced-motion:reduce){.profile-gate:before{animation:none}}
+.profile-gate{position:fixed;inset:0;background:linear-gradient(135deg,#f6f8fc,#eef2f8);z-index:100;display:grid;place-items:center;padding:22px;overflow:auto}
 .profile-gate[hidden]{display:none}
-.profile-box{position:relative;z-index:1;width:min(560px,100%);background:#ffffffed;backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 18px 60px #24345312}
-.profile-brand{display:flex;align-items:center;gap:11px;margin-bottom:28px}
-.profile-brand .logo-name{font-size:23px}
-.profile-box h1{font-size:25px;margin:0 0 8px}
-.profile-intro{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 22px}
-.profile-list{display:grid;gap:9px;margin:18px 0}
-.profile-choice-row{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(115deg,#fff 0%,#fbfcff 100%);transition:border-color .16s,background .16s;min-height:104px}
-.profile-choice-row:hover{border-color:#c7d0e4;background:#fcfcff}
-.profile-choice{display:flex;align-items:center;gap:17px;flex:1;min-width:0;padding:5px 7px;border:0;border-radius:10px;background:transparent;text-align:left;color:var(--text);min-height:82px}
-.profile-choice:hover{background:#f7f8fc}
-.profile-delete{flex:0 0 auto;border:1px solid transparent;border-radius:8px;background:transparent;color:#8992a3;padding:8px 9px;font-size:11px;font-weight:650;transition:.16s}
-.profile-delete:hover{border-color:#f0caca;background:#fff7f7;color:#b44747}
-.profile-edit{flex:0 0 auto;border:1px solid #e5e9f4;border-radius:8px;background:#f8f9ff;color:#5367bd;padding:8px 10px;font-size:11px;font-weight:700;transition:.16s}
-.profile-edit:hover{border-color:#cbd4ff;background:#eef1ff;transform:translateY(-1px)}
-.profile-choice-row{box-shadow:0 3px 12px #26385b08}
-.profile-choice-row:hover{transform:translateY(-1px);box-shadow:0 7px 18px #26385b0d}
-.profile-box{animation:profileIn .35s cubic-bezier(.2,.8,.2,1)}
-@keyframes profileIn{from{opacity:0;transform:translateY(10px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
-.profile-choice .profile-dot{width:82px;height:82px;flex:0 0 82px;border-radius:21px;font-size:39px;box-shadow:inset 0 1px 0 #ffffffc9,0 5px 14px #1d2b4520}
-.profile-choice strong{display:block;font-size:14px;letter-spacing:-.2px}
-.profile-choice small{display:block;color:var(--muted);font-size:12px;margin-top:5px}
-
-@media(max-width:520px){.profile-choice-row{min-height:88px;padding:8px;gap:5px}.profile-choice{gap:11px;min-height:68px;padding:3px}.profile-choice .profile-dot{width:66px;height:66px;flex-basis:66px;border-radius:17px;font-size:32px}.profile-choice .profile-dot.profile-emblem{border-radius:17px}.profile-edit,.profile-delete{padding:7px 6px;font-size:10px}}
+.profile-box{width:min(440px,100%);background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px;box-shadow:0 12px 40px #2434530d}
+.profile-brand{display:flex;align-items:center;gap:11px;margin-bottom:22px}
+.profile-brand .logo-name{font-size:22px}
+.profile-box h1{font-size:23px;margin:0 0 8px}
+.profile-intro{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 20px}
+.profile-list{display:grid;gap:8px;margin:16px 0 20px}
+.profile-choice{display:flex;align-items:center;width:100%;min-height:48px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;text-align:left;color:var(--text);font:inherit;font-size:14px;font-weight:650;cursor:pointer;transition:background .15s,border-color .15s}
+.profile-choice:hover{background:#f7f9fc;border-color:#bfc9dc}
+.profile-row{display:flex;align-items:center;gap:8px}
+.profile-row .profile-choice{flex:1;min-width:0}
+.profile-actions{display:flex;gap:6px;flex-shrink:0}
+.profile-action{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:7px;padding:8px 10px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}
+.profile-action:hover{background:#f7f9fc;color:var(--text);border-color:#bfc9dc}
+.profile-action.remove:hover{color:#b42318;border-color:#e7b8b4;background:#fff8f7}
+@media(max-width:420px){.profile-row{flex-wrap:wrap}.profile-row .profile-choice{flex-basis:100%}.profile-actions{margin-left:auto}}
 .profile-create{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
 .profile-create label{display:block;font-size:11px;font-weight:750;margin-bottom:7px}
 .profile-create-row{display:flex;gap:8px}
 .profile-create-row input{flex:1;min-width:0;padding:11px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:12px}
-.profile-note{font-size:11px;color:var(--muted);line-height:1.5;margin:15px 0 0}
-.profile-empty{padding:17px;border:1px dashed #dce2ec;border-radius:10px;color:var(--muted);font-size:12px;text-align:center}
+.profile-note{font-size:11px;color:var(--muted);line-height:1.5;margin:14px 0 0}
+.profile-empty{padding:12px 0;color:var(--muted);font-size:12px}
+@media(max-width:520px){.profile-box{padding:22px}.profile-create-row{flex-direction:column}}
 .profile-dot img,.avatar img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
 .profile-avatar-section{margin-top:15px}
 .profile-avatar-label{font-size:11px;font-weight:750;margin-bottom:9px}
@@ -904,42 +893,20 @@ body[data-app-theme="forest"] .tag{background:#34435e;color:#dce5ff}
 body[data-app-theme="forest"] .tag{background:#345342;color:#e0f3e6}
 
 
-/* Profile chooser readability is intentionally independent of the workspace theme. */
-.profile-gate .profile-box{background:rgba(255,255,255,.97)!important;color:#253149!important;border-color:#dce3ef!important}
-.profile-gate .profile-brand .logo-name,
-.profile-gate .profile-box h1,
-.profile-gate .profile-box label,
-.profile-gate .profile-style-heading,
-.profile-gate .profile-avatar-label{color:#253149!important;opacity:1!important}
-.profile-gate .profile-intro,
-.profile-gate .profile-note,
-.profile-gate .profile-choice small,
-.profile-gate .profile-empty{color:#63718a!important;opacity:1!important}
-.profile-gate .profile-choice-row{background:linear-gradient(115deg,#fff 0%,#f7f9fd 100%)!important;border-color:#d8e0ed!important}
-.profile-gate .profile-choice strong{color:#253149!important;opacity:1!important}
-.profile-gate .profile-choice{color:#253149!important}
-.profile-gate .profile-create{border-color:#d8e0ed!important}
-.profile-gate .profile-create-row input{background:#fff!important;color:#253149!important;border-color:#cbd5e3!important}
-.profile-gate .profile-create-row input::placeholder{color:#8793a6!important;opacity:1}
-.profile-gate .profile-style-section{background:linear-gradient(145deg,#fff,#f5f7fc)!important;border-color:#d8e0ed!important}
-.profile-gate .profile-style-heading,.profile-gate .profile-effect-row label{color:#526078!important}
-.profile-gate .profile-effect-row select{background:#fff!important;color:#253149!important;border-color:#cbd5e3!important}
-.profile-gate .profile-edit{background:#f2f5ff!important;color:#4056b2!important;border-color:#dce3fa!important}
-.profile-gate .profile-delete{color:#68758a!important}
-.profile-gate .profile-delete:hover{color:#a53f48!important;background:#fff4f4!important}
-.profile-gate .profile-empty{border-color:#cbd5e3!important}
-/* Make the active profile emblem a real identity marker in the top bar. */
-.topbar .profile-switch{max-width:245px;min-height:54px;gap:11px;padding:6px 13px;background:var(--white);color:var(--text);border-color:var(--line)}
-.topbar .profile-switch .profile-dot{width:42px;height:42px;flex:0 0 42px;border-radius:13px;font-size:21px;box-shadow:0 3px 10px #1d2b4520}
-.topbar .profile-switch .profile-dot.profile-emblem{border-radius:13px}
-.topbar .profile-switch-name{font-size:13px;font-weight:750;max-width:165px}
-@media(max-width:520px){
- .topbar .profile-switch{max-width:175px;min-height:46px;padding:5px 8px;gap:8px}
- .topbar .profile-switch .profile-dot{width:35px;height:35px;flex-basis:35px;border-radius:11px;font-size:18px}
- .topbar .profile-switch-name{max-width:105px;font-size:12px}
-}
-
-
+/* Simple profile chooser */
+.profile-gate .profile-box{background:#fff;color:#253149;border-color:#dce3ef}
+.profile-gate .profile-intro,.profile-gate .profile-note,.profile-gate .profile-empty{color:#63718a}
+.profile-gate .profile-choice{color:#253149;background:#fff;border-color:#d8e0ed}
+.profile-gate .profile-choice:hover{background:#f7f9fc;border-color:#bfc9dc}
+.profile-row{display:flex;align-items:center;gap:8px}
+.profile-row .profile-choice{flex:1;min-width:0}
+.profile-actions{display:flex;gap:6px;flex-shrink:0}
+.profile-action{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:7px;padding:8px 10px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}
+.profile-action:hover{background:#f7f9fc;color:var(--text);border-color:#bfc9dc}
+.profile-action.remove:hover{color:#b42318;border-color:#e7b8b4;background:#fff8f7}
+@media(max-width:420px){.profile-row{flex-wrap:wrap}.profile-row .profile-choice{flex-basis:100%}.profile-actions{margin-left:auto}}
+.profile-gate .profile-create{border-color:#d8e0ed}
+.profile-gate .profile-create-row input{background:#fff;color:#253149;border-color:#cbd5e3}
 /* Refined FindIt brand mark */
 .logo-mark{width:43px;height:43px;flex:0 0 43px;border-radius:14px;background:linear-gradient(145deg,#7188f2 0%,#526de5 55%,#4058c4 100%);display:grid;place-items:center;box-shadow:0 7px 18px rgba(73,96,205,.27),inset 0 1px 0 rgba(255,255,255,.38);position:relative;overflow:visible}
 .logo-mark:after{content:"";position:absolute;inset:-4px;border-radius:17px;border:1px solid rgba(105,128,229,.20);pointer-events:none}
@@ -1001,7 +968,6 @@ body[data-app-theme="forest"] .tag{background:#345342;color:#e0f3e6}
     <input class="global-search" id="globalSearch" type="search" placeholder="⌕  Search everything..." aria-label="Search everything">
     <button class="btn btn-primary" id="addTop">＋ Add Item</button>
     <button class="profile-switch" id="profileSwitch" type="button" title="Switch profile">
-       <span class="profile-dot" id="profileInitial">?</span>
        <span class="profile-switch-name" id="profileName">Choose profile</span>
        <span aria-hidden="true">⌄</span>
      </button>
@@ -1264,58 +1230,20 @@ body[data-app-theme="forest"] .tag{background:#345342;color:#e0f3e6}
 <div class="profile-gate" id="profileGate" hidden>
   <section class="profile-box" aria-labelledby="profileGateTitle">
     <div class="profile-brand">
-      <div class="logo-mark" aria-hidden="true">
-        <svg class="findit-symbol" width="32" height="32" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><defs><linearGradient id="pinGlow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dce7ff"/></linearGradient></defs><path d="M24 3.5C13.2 3.5 5 11.6 5 22.1c0 12.3 19 22.5 19 22.5s19-10.2 19-22.5C43 11.6 34.8 3.5 24 3.5Z" fill="url(#pinGlow)"/><path d="m12.8 19.2 11.2-5.4 11.2 5.4-11.2 5.5-11.2-5.5Z" fill="#526de5"/><path d="M12.8 20.1v11.2L24 36.8V25.5L12.8 20.1Z" fill="#3855cb"/><path d="M35.2 20.1v11.2L24 36.8V25.5l11.2-5.4Z" fill="#7188f0"/><path d="M18.2 22.8v5.4l5.8 2.9v-5.5l-5.8-2.8Z" fill="#fff" opacity=".96"/><path d="m35.4 7.4 1.2-3.1 1.2 3.1 3.1 1.2-3.1 1.2-1.2 3.1-1.2-3.1-3.1-1.2 3.1-1.2Z" fill="#fff"/></svg>
-      </div>
+      <div class="logo-mark" aria-hidden="true"><svg class="findit-symbol" width="32" height="32" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 3.5C13.2 3.5 5 11.6 5 22.1c0 12.3 19 22.5 19 22.5s19-10.2 19-22.5C43 11.6 34.8 3.5 24 3.5Z" fill="#fff"/><path d="m12.8 19.2 11.2-5.4 11.2 5.4-11.2 5.5-11.2-5.5Z" fill="#526de5"/><path d="M12.8 20.1v11.2L24 36.8V25.5L12.8 20.1Z" fill="#3855cb"/><path d="M35.2 20.1v11.2L24 36.8V25.5l11.2-5.4Z" fill="#7188f0"/></svg></div>
       <div class="logo-name">FindIt</div>
     </div>
-    <h1 id="profileGateTitle">Who's using FindIt?</h1>
-    <p class="profile-intro" id="profileGateIntro">Choose a profile or create a new one. Each profile has its own private inventory on this device.</p>
+    <h1 id="profileGateTitle">Choose a profile</h1>
+    <p class="profile-intro" id="profileGateIntro">Choose a profile or create a new one. Each profile keeps its own inventory on this device.</p>
     <div class="profile-list" id="profileList"></div>
     <div class="profile-create">
       <label for="profileNewName" id="profileFormLabel">CREATE A PROFILE</label>
       <div class="profile-create-row">
-        <input id="profileNewName" maxlength="30" placeholder="e.g. Mom, Alex, or My Stuff" autocomplete="off" required>
-      </div>
-      <div class="profile-avatar-section">
-        <div class="profile-avatar-label">CHOOSE A PROFILE PICTURE *</div>
-        <div class="avatar-presets" id="avatarPresets" aria-label="Profile picture choices">
-          <button class="avatar-preset" type="button" data-avatar="🐦" aria-label="Bird">🐦</button>
-          <button class="avatar-preset" type="button" data-avatar="🐺" aria-label="Wolf">🐺</button>
-          <button class="avatar-preset" type="button" data-avatar="🦊" aria-label="Fox">🦊</button>
-          <button class="avatar-preset" type="button" data-avatar="🐻" aria-label="Bear">🐻</button>
-          <button class="avatar-preset" type="button" data-avatar="🐱" aria-label="Cat">🐱</button>
-          <button class="avatar-preset" type="button" data-avatar="🐶" aria-label="Dog">🐶</button>
-          <button class="avatar-preset" type="button" data-avatar="🦉" aria-label="Owl">🦉</button>
-          <button class="avatar-preset" type="button" data-avatar="🐰" aria-label="Rabbit">🐰</button>
-          <button class="avatar-preset" type="button" data-avatar="🦌" aria-label="Deer">🦌</button>
-          <button class="avatar-preset" type="button" data-avatar="🐯" aria-label="Tiger">🐯</button>
-          <button class="avatar-preset" type="button" data-avatar="🐧" aria-label="Penguin">🐧</button>
-          <button class="avatar-preset" type="button" data-avatar="🐢" aria-label="Turtle">🐢</button>
-        </div>
-        <div class="avatar-upload">
-          <label for="profilePhoto">Or upload your own picture</label>
-          <input id="profilePhoto" type="file" accept="image/*">
-        </div>
-        <div class="profile-preview" id="profilePreview" aria-label="Selected profile picture">?</div>
-        <div class="profile-style-section">
-          <div class="profile-style-heading">PROFILE BACKGROUND</div>
-          <div class="profile-theme-options" id="profileThemeOptions">
-            <button class="profile-theme-option selected" type="button" data-theme="ice"><span class="theme-swatch ice"></span>Ice</button>
-            <button class="profile-theme-option" type="button" data-theme="fire"><span class="theme-swatch fire"></span>Fire</button>
-            <button class="profile-theme-option" type="button" data-theme="water"><span class="theme-swatch water"></span>Water</button>
-            <button class="profile-theme-option" type="button" data-theme="gold"><span class="theme-swatch gold"></span>Gold</button>
-            <button class="profile-theme-option" type="button" data-theme="aurora"><span class="theme-swatch aurora"></span>Aurora</button>
-          </div>
-          <div class="profile-effect-row"><label for="profileEffect">ANIMATION</label><select id="profileEffect"><option value="snow">Falling snow</option><option value="flame">Fire sparks</option><option value="bubbles">Water bubbles</option><option value="sparkles">Gold sparkles</option><option value="none">No animation</option></select></div>
-        </div>
-      </div>
-      <div class="profile-create-row" style="margin-top:14px">
+        <input id="profileNewName" maxlength="30" placeholder="Enter a profile name" autocomplete="off" required>
         <button class="btn btn-primary" id="createProfile" type="button">Create profile</button>
-        <button class="btn" id="cancelProfileEdit" type="button" hidden>Cancel</button>
       </div>
     </div>
-    <p class="profile-note">Profiles keep inventories separate on this device. No accounts, passwords, or online sharing are involved. A name and profile picture are required.</p>
+    <p class="profile-note">Profiles keep inventories separate on this device. No accounts or passwords are required.</p>
   </section>
 </div>
 <div class="toast" id="toast"></div>
@@ -1396,40 +1324,16 @@ function save(){
     return true;
   }catch(e){notify("Storage full. Try a smaller photo.");return false}
 }
-function avatarMarkup(avatar, fallback="?"){
-  if(typeof avatar==="string"&&avatar.startsWith("data:image/"))return `<img src="${avatar}" alt="">`;
-  return esc(avatar||fallback);
-}
-function profileEmblemMarkup(profile, fallback="?"){
-  const theme=["ice","fire","water","gold","aurora"].includes(profile.theme)?profile.theme:"ice";
-  const effect=["snow","flame","bubbles","sparkles","none"].includes(profile.effect)?profile.effect:"snow";
-  return `<span class="profile-dot profile-emblem theme-${theme} effect-${effect}">${avatarMarkup(profile.avatar,fallback)}</span>`;
-}
-function updateProfilePreview(){
-  const preview=$("profilePreview");
-  preview.className=`profile-preview profile-emblem theme-${selectedProfileTheme} effect-${selectedProfileEffect}`;
-  preview.innerHTML=selectedProfileAvatar?avatarMarkup(selectedProfileAvatar):"?";
-  document.querySelectorAll(".avatar-preset").forEach(btn=>btn.classList.toggle("selected",btn.dataset.avatar===selectedProfileAvatar));
-  document.querySelectorAll(".profile-theme-option").forEach(btn=>btn.classList.toggle("selected",btn.dataset.theme===selectedProfileTheme));
-  $("profileEffect").value=selectedProfileEffect;
-}
-function setProfileAvatar(value){selectedProfileAvatar=value;$("profilePhoto").value="";updateProfilePreview()}
 function showProfileGate(){
-  editingProfileId=null;
-  $("cancelProfileEdit").hidden=true;
   const gate=$("profileGate");
   const hasProfiles=profiles.length>0;
   $("profileGateTitle").textContent=hasProfiles?"Who's using FindIt?":"Create your first profile";
-  $("profileGateIntro").textContent=hasProfiles?"Choose who's using FindIt, or create another profile below.":"First, give your FindIt space a name and choose a profile picture. You need both to get started.";
-  $("profileFormLabel").textContent=hasProfiles?"ADD ANOTHER PROFILE":"YOUR PROFILE NAME *";
+  $("profileGateIntro").textContent=hasProfiles?"Choose a profile to open its inventory, or create another one.":"Give your FindIt space a name to get started.";
+  $("profileFormLabel").textContent=hasProfiles?"ADD ANOTHER PROFILE":"PROFILE NAME";
   $("createProfile").textContent=hasProfiles?"Add profile":"Create profile";
-  $("profileNewName").placeholder=hasProfiles?"e.g. Mom, Alex, or My Stuff":"e.g. Alex or My Stuff";
-  $("profileList").innerHTML=hasProfiles?profiles.map(p=>`<div class="profile-choice-row"><button class="profile-choice" type="button" data-profile="${esc(p.id)}">${profileEmblemMarkup(p,p.name.trim().charAt(0).toUpperCase())}<span><strong>${esc(p.name)}</strong><small>Open this inventory</small></span></button><button class="profile-edit" type="button" data-edit-profile="${esc(p.id)}" aria-label="Edit ${esc(p.name)} profile" title="Edit profile">Edit</button><button class="profile-delete" type="button" data-delete-profile="${esc(p.id)}" aria-label="Delete ${esc(p.name)} profile" title="Delete profile">Delete</button></div>`).join(""):"<div class=\"profile-empty\">No profiles exist yet. Create one below to continue.</div>";
+  $("profileNewName").placeholder=hasProfiles?"Enter a profile name":"e.g. Alex or My Stuff";
+  $("profileList").innerHTML=hasProfiles?profiles.map(p=>`<div class="profile-row"><button class="profile-choice" type="button" data-profile="${esc(p.id)}">${esc(p.name)}</button><div class="profile-actions"><button class="profile-action" type="button" data-profile-action="edit" data-profile-id="${esc(p.id)}">Edit</button><button class="profile-action remove" type="button" data-profile-action="remove" data-profile-id="${esc(p.id)}">Remove</button></div></div>`).join(""):'<div class="profile-empty">No profiles yet. Create one below.</div>' ;
   $("profileNewName").value="";
-  selectedProfileAvatar="";
-  selectedProfileTheme="ice";selectedProfileEffect="snow";
-  $("profilePhoto").value="";
-  updateProfilePreview();
   gate.hidden=false;
   setTimeout(()=>$ ("profileNewName").focus(),0);
 }
@@ -1438,77 +1342,19 @@ function chooseProfile(id){
   activeProfileId=id;items=Array.isArray(profile.items)?profile.items:[];locations=Array.isArray(profile.locations)?profile.locations:[];checklists=Array.isArray(profile.checklists)?profile.checklists:[];activities=Array.isArray(profile.activities)?profile.activities:[];
   localStorage.setItem(ACTIVE_PROFILE_KEY,id);$("profileGate").hidden=true;
   $("profileName").textContent=profile.name;
-  $("profileInitial").outerHTML=profileEmblemMarkup(profile,profile.name.trim().charAt(0).toUpperCase()).replace("profile-dot profile-emblem", "profile-dot profile-emblem") .replace("<span class=", "<span id=\"profileInitial\" class=");
   render();
 }
-function deleteProfile(id){
-  const profile=profiles.find(p=>p.id===id);if(!profile)return;
-  const itemCount=Array.isArray(profile.items)?profile.items.length:0;
-  const message=`Delete the profile "${profile.name}" and its ${itemCount} saved item${itemCount===1?"":"s"}? This cannot be undone.`;
-  if(!confirm(message))return;
-  if(id===activeProfileId)save();
-  profiles=profiles.filter(p=>p.id!==id);
-  try{
-    localStorage.setItem(PROFILES_KEY,JSON.stringify(profiles));
-    if(id===activeProfileId){
-      activeProfileId=null;items=[];locations=[];localStorage.removeItem(ACTIVE_PROFILE_KEY);
-      $("profileName").textContent="Choose profile";$("profileInitial").textContent="?";
-    }
-  }catch(e){notify("Could not delete this profile. Storage may be unavailable.");return}
-  notify(`Deleted ${profile.name}'s profile.`);
-  if(id===activeProfileId||!activeProfileId)showProfileGate();
-  else showProfileGate();
-}
-function editProfile(id){
-  const profile=profiles.find(p=>p.id===id);if(!profile)return;
-  editingProfileId=id;
-  $("profileFormLabel").textContent="EDIT PROFILE";
-  $("createProfile").textContent="Save changes";
-  $("cancelProfileEdit").hidden=false;
-  $("profileNewName").value=profile.name;
-  selectedProfileAvatar=profile.avatar||"";
-  selectedProfileTheme=profile.theme||"ice";selectedProfileEffect=profile.effect||"snow";
-  $("profilePhoto").value="";
-  updateProfilePreview();
-  $("profileNewName").focus();
-  $("profileNewName").scrollIntoView({behavior:"smooth",block:"center"});
-}
-function cancelProfileEdit(){
-  editingProfileId=null;
-  $("profileFormLabel").textContent=profiles.length?"ADD ANOTHER PROFILE":"YOUR PROFILE NAME *";
-  $("createProfile").textContent=profiles.length?"Add profile":"Create profile";
-  $("cancelProfileEdit").hidden=true;
-  $("profileNewName").value="";
-  selectedProfileAvatar="";
-  selectedProfileTheme="ice";selectedProfileEffect="snow";
-  $("profilePhoto").value="";
-  updateProfilePreview();
-}
-async function createProfile(){
+function createProfile(){
   const name=$("profileNewName").value.trim();
   if(!name){notify("Enter a profile name first.");$("profileNewName").focus();return}
-  if(!selectedProfileAvatar){notify("Choose an animal picture or upload your own.");return}
-  if(profiles.some(p=>p.id!==editingProfileId&&p.name.toLowerCase()===name.toLowerCase())){notify("That profile name already exists.");return}
-  if(editingProfileId){
-    const profile=profiles.find(p=>p.id===editingProfileId);if(!profile)return;
-    const old={name:profile.name,avatar:profile.avatar,theme:profile.theme,effect:profile.effect};
-    profile.name=name;profile.avatar=selectedProfileAvatar;profile.theme=selectedProfileTheme;profile.effect=selectedProfileEffect;
-    try{localStorage.setItem(PROFILES_KEY,JSON.stringify(profiles));}
-    catch(e){profile.name=old.name;profile.avatar=old.avatar;profile.theme=old.theme;profile.effect=old.effect;notify("Could not save these changes. Try a smaller picture.");return}
-    const wasActive=profile.id===activeProfileId;
-    editingProfileId=null;
-    if(wasActive){$("profileName").textContent=profile.name;$("profileInitial").outerHTML=profileEmblemMarkup(profile,profile.name.trim().charAt(0).toUpperCase()).replace("<span class=", "<span id=\"profileInitial\" class=");}
-    notify("Profile updated.");
-    showProfileGate();
-    return;
-  }
+  if(profiles.some(p=>p.name.toLowerCase()===name.toLowerCase())){notify("That profile name already exists.");return}
   const firstProfile=profiles.length===0;
-  const profile={id:makeId(),name,avatar:selectedProfileAvatar,theme:selectedProfileTheme,effect:selectedProfileEffect,items:firstProfile?legacyItems:[],locations:firstProfile?legacyLocations:[],checklists:[],activities:[]};
+  const profile={id:makeId(),name,items:firstProfile?legacyItems:[],locations:firstProfile?legacyLocations:[],checklists:[],activities:[]};
   profiles.push(profile);
   try{
     localStorage.setItem(PROFILES_KEY,JSON.stringify(profiles));
     if(firstProfile){localStorage.removeItem(KEY);localStorage.removeItem(LOCATION_KEY);legacyItems=[];legacyLocations=[];}
-  }catch(e){profiles.pop();notify("Could not save this profile. Try a smaller picture.");return}
+  }catch(e){profiles.pop();notify("Could not save this profile.");return}
   $("profileNewName").value="";
   chooseProfile(profile.id);
 }
@@ -1998,22 +1844,40 @@ $("clear").addEventListener("click",()=>{
 });
 $("profileSwitch").addEventListener("click",showProfileGate);
 $("createProfile").addEventListener("click",createProfile);
-$("cancelProfileEdit").addEventListener("click",cancelProfileEdit);
 $("profileNewName").addEventListener("keydown",e=>{if(e.key==="Enter")createProfile()});
 $("profileList").addEventListener("click",e=>{
-  const deleteButton=e.target.closest("[data-delete-profile]");
-  if(deleteButton){deleteProfile(deleteButton.dataset.deleteProfile);return}
-  const editButton=e.target.closest("[data-edit-profile]");
-  if(editButton){editProfile(editButton.dataset.editProfile);return}
+  const action=e.target.closest("[data-profile-action]");
+  if(action){
+    const id=action.dataset.profileId;
+    const profile=profiles.find(p=>p.id===id);
+    if(!profile)return;
+    if(action.dataset.profileAction==="edit"){
+      const nextName=prompt("Edit profile name:",profile.name);
+      if(nextName===null)return;
+      const name=nextName.trim();
+      if(!name){notify("Profile name cannot be empty.");return}
+      if(profiles.some(p=>p.id!==id&&p.name.toLowerCase()===name.toLowerCase())){notify("That profile name already exists.");return}
+      profile.name=name;
+      localStorage.setItem(PROFILES_KEY,JSON.stringify(profiles));
+      if(activeProfileId===id)$ ("profileName").textContent=name;
+      showProfileGate();
+      notify("Profile name updated.");
+      return;
+    }
+    if(action.dataset.profileAction==="remove"){
+      if(!confirm(`Remove the profile "${profile.name}" and its saved data from this device?`))return;
+      profiles=profiles.filter(p=>p.id!==id);
+      localStorage.setItem(PROFILES_KEY,JSON.stringify(profiles));
+      if(activeProfileId===id){
+        activeProfileId=null;items=[];locations=[];checklists=[];activities=[];
+        localStorage.removeItem(ACTIVE_PROFILE_KEY);
+        showProfileGate();
+      }else showProfileGate();
+      notify("Profile removed.");
+      return;
+    }
+  }
   const choice=e.target.closest("[data-profile]");if(choice)chooseProfile(choice.dataset.profile);
-});
-$("avatarPresets").addEventListener("click",e=>{const choice=e.target.closest("[data-avatar]");if(choice)setProfileAvatar(choice.dataset.avatar)});
-$("profileThemeOptions").addEventListener("click",e=>{const option=e.target.closest("[data-theme]");if(!option)return;selectedProfileTheme=option.dataset.theme;updateProfilePreview()});
-$("profileEffect").addEventListener("change",e=>{selectedProfileEffect=e.target.value;updateProfilePreview()});
-$("profilePhoto").addEventListener("change",async e=>{
-  const file=e.target.files&&e.target.files[0];if(!file)return;
-  try{selectedProfileAvatar=await compress(file);updateProfilePreview()}
-  catch(err){notify(err.message||"Could not use that picture.");e.target.value=""}
 });
 
 const savedAppTheme=localStorage.getItem(APP_THEME_KEY)||"light";
